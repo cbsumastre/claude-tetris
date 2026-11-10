@@ -21,3 +21,5 @@ Juego completo en `game.js` (script clásico, sin módulos), cargado por `index.
 - **Skins** (`currentSkin`): `SKIN_PALETTES` (colores) + `SKIN_DRAWERS` (función de dibujo por bloque) para `retro`/`neon`/`pastel`/`pixel`; `drawBlock` delega según skin. `applySkin` pone `data-skin` en `<html>` (CSS ajusta fondo/rejilla), guarda en `localStorage` (`tetris-skin`) y redibuja sin recargar.
 - **Estado global mutable**: `board`, `current`, `next`, `score`, `lines`, `level`, `paused`, `gameOver`.
 - **Input**: `keydown` global — flechas mover/rotar/soft-drop, Espacio hard-drop, `P`/`Esc` abren menú de pausa (`#pause-overlay`: reanudar, reiniciar, ver controles, nivel inicial persistido en `localStorage`); input del juego bloqueado si `paused` o `gameOver` y ~200 ms tras reanudar/reiniciar (más auto-repeat de teclas mantenidas).
+
+- Modelo preferido: `opusplan` (usar Opus para planificar y Sonnet para ejecutar).
